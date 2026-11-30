@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 100 Open Source</title>
+<meta name="description" content="The 100 most famous, most-starred open-source GitHub repos: DSA, interviews, system design, Claude Code skills, AI, frameworks and tools.">
+<style>
+:root{--bg:#fbfaf8;--fg:#1d1b19;--muted:#6b665f;--line:#e6e2dc;--card:#fff;--accent:#c2185b;--chip:#f3efe9}
+@media (prefers-color-scheme:dark){:root{--bg:#141312;--fg:#efebe5;--muted:#9a948b;--line:#2b2926;--card:#1b1a18;--accent:#f06292;--chip:#24221f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em}
+.sub{color:var(--muted);max-width:680px;margin:0 0 20px}
+.stats{color:var(--muted);font-size:13px;margin-bottom:24px}
+.stats b{color:var(--fg)}
+.bar{position:sticky;top:0;background:var(--bg);padding:12px 0;z-index:2;border-bottom:1px solid var(--line)}
+input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:inherit}
+input:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.sort{margin-left:auto}
+h2{font-size:18px;margin:32px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:border-color .15s}
+a.card:hover{border-color:var(--accent)}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.name{font-weight:600;word-break:break-word}
+.name span{color:var(--muted);font-weight:400}
+.star{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.note{margin:6px 0 8px;font-size:14px}
+.meta{color:var(--muted);font-size:12px}
+.rank{color:var(--accent);font-weight:700;margin-right:6px;font-variant-numeric:tabular-nums}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+footer{margin-top:48px;color:var(--muted);font-size:13px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Top 100 Open Source</h1>
+  <p class="sub">The most famous, most-starred GitHub repos worth knowing: learn to code, crack DSA and interviews, master system design, use Claude Code and agent skills, build with AI, and ship real software.</p>
+  <div class="stats" id="stats">Loading…</div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search repos, topics, languages…" aria-label="Search">
+    <div class="chips" id="chips"></div>
+  </div>
+  <div id="list"></div>
+  <footer>Curated by <a href="https://github.com/Ralpberry-Labs">Ralpberry Labs</a> · <a href="https://github.com/Ralpberry-Labs/top-100-oss">Source on GitHub</a> · Suggest a repo by opening an issue.</footer>
+</div>
+<script>
+const k=n=>n>=1000?(n/1000).toFixed(n>=100000?0:1)+'k':String(n);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let data=[],cat='All',byStars=false;
+fetch('data.json').then(r=>r.json()).then(d=>{
+  data=d.repos.map((r,i)=>({...r,rank:i+1}));
+  const total=data.reduce((a,r)=>a+r.stars,0);
+  document.getElementById('stats').innerHTML=`<b>${data.length}</b> repos · <b>${(total/1e6).toFixed(1)}M</b> combined stars · stats refreshed <b>${esc(d.updated)}</b>`;
+  const cats=['All',...new Set(data.map(r=>r.category))];
+  const chips=document.getElementById('chips');
+  chips.innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c==='All'}" data-c="${esc(c)}">${esc(c)}</button>`).join('')+`<button class="chip sort" aria-pressed="false" id="sort">Sort by stars</button>`;
+  chips.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.id==='sort'){byStars=!byStars;b.setAttribute('aria-pressed',byStars)}
+    else{cat=b.dataset.c;chips.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+    render()};
+  document.getElementById('q').oninput=render;render();
+}).catch(()=>{document.getElementById('stats').textContent='Could not load data.json.'});
+function card(r){const [o,n]=r.full_name.split('/');
+  return `<a class="card" href="${esc(r.html_url)}" target="_blank" rel="noopener"><div class="top"><div class="name"><span class="rank">${r.rank}</span><span>${esc(o)}/</span>${esc(n)}</div><div class="star">★ ${k(r.stars)}</div></div><p class="note">${esc(r.note)}</p><div class="meta">${esc(r.language||'Docs')}${r.license&&r.license!=='NOASSERTION'?' · '+esc(r.license):''} · ${k(r.forks)} forks · updated ${esc(r.pushed)}</div></a>`}
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  let rows=data.filter(r=>(cat==='All'||r.category===cat)&&(!q||[r.full_name,r.note,r.language,r.category].join(' ').toLowerCase().includes(q)));
+  const el=document.getElementById('list');
+  if(!rows.length){el.innerHTML='<p class="empty">No repos match.</p>';return}
+  if(byStars){el.innerHTML='<h2>By stars</h2><div class="grid">'+[...rows].sort((a,b)=>b.stars-a.stars).map(card).join('')+'</div>';return}
+  const groups=[...new Set(rows.map(r=>r.category))];
+  el.innerHTML=groups.map(g=>`<h2>${esc(g)}</h2><div class="grid">${rows.filter(r=>r.category===g).map(card).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>

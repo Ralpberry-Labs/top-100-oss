@@ -1,0 +1,100 @@
+Learn to Code & CS	freeCodeCamp/freeCodeCamp	Full free curriculum: web, Python, math, CS, with certifications.
+Learn to Code & CS	EbookFoundation/free-programming-books	The biggest index of free programming books in every language.
+Learn to Code & CS	ossu/computer-science	A full CS degree path built only from free university courses.
+Learn to Code & CS	codecrafters-io/build-your-own-x	Learn by rebuilding Git, Redis, Docker, databases and more from scratch.
+Learn to Code & CS	practical-tutorials/project-based-learning	Project-based tutorials across every major language.
+Learn to Code & CS	nilbuild/developer-roadmap	Step-by-step roadmaps for frontend, backend, DevOps, AI and more.
+Learn to Code & CS	Developer-Y/cs-video-courses	Every CS course with free video lectures, by topic.
+Learn to Code & CS	jlevy/the-art-of-command-line	Master the shell on one page.
+Learn to Code & CS	getify/You-Dont-Know-JS	The deep-dive book series on how JavaScript really works.
+Learn to Code & CS	mtdvio/every-programmer-should-know	Core technical knowledge every developer should have.
+Learn to Code & CS	papers-we-love/papers-we-love	Classic computer science papers to read and discuss.
+Learn to Code & CS	microsoft/Web-Dev-For-Beginners	12-week, 24-lesson web development course from Microsoft.
+DSA & Coding Interviews	jwasham/coding-interview-university	The famous self-study plan to become a software engineer.
+DSA & Coding Interviews	TheAlgorithms/Python	Every classic algorithm implemented in Python.
+DSA & Coding Interviews	trekhleb/javascript-algorithms	Algorithms and data structures in JavaScript with explanations.
+DSA & Coding Interviews	krahets/hello-algo	Animated, illustrated DSA book with runnable code in 12+ languages.
+DSA & Coding Interviews	labuladong/fucking-algorithm	LeetCode patterns: not only how, but why.
+DSA & Coding Interviews	yangshun/tech-interview-handbook	Curated interview prep incl. the Grind 75 / Blind 75 lists.
+DSA & Coding Interviews	kdn251/interviews	Everything you need to know to get the job, with code.
+DSA & Coding Interviews	TheAlgorithms/Java	Every classic algorithm implemented in Java.
+DSA & Coding Interviews	youngyangyang04/leetcode-master	200 classic LeetCode problems in a proven study order.
+DSA & Coding Interviews	doocs/leetcode	LeetCode solutions in almost every language.
+DSA & Coding Interviews	kunal-kushwaha/DSA-Bootcamp-Java	Complete DSA bootcamp: notes, code and assignments.
+DSA & Coding Interviews	OI-wiki/OI-wiki	The competitive programming (OI/ICPC) encyclopedia.
+DSA & Coding Interviews	bregman-arie/devops-exercises	2,600+ DevOps and SRE interview exercises: Linux, Docker, K8s, AWS.
+System Design	donnemartin/system-design-primer	The #1 resource to learn how to design large-scale systems.
+System Design	ByteByteGoHq/system-design-101	Complex systems explained with simple visuals.
+System Design	binhnguyennus/awesome-scalability	Patterns of scalable, reliable, high-performance systems.
+System Design	karanpratapsingh/system-design	A full system design course, free and open.
+System Design	ashishps1/awesome-system-design-resources	Free system design concepts and interview resources.
+Claude Code & Agent Skills	anthropics/claude-code	Claude Code itself: the agentic coding tool in your terminal.
+Claude Code & Agent Skills	anthropics/skills	Anthropic's official public repository of Agent Skills.
+Claude Code & Agent Skills	anthropics/claude-plugins-official	Official directory of high-quality Claude Code plugins.
+Claude Code & Agent Skills	obra/superpowers	Agentic skills framework and development methodology.
+Claude Code & Agent Skills	mattpocock/skills	Skills for real engineers, straight from a working .agents folder.
+Claude Code & Agent Skills	addyosmani/agent-skills	Production-grade engineering skills for coding agents.
+Claude Code & Agent Skills	multica-ai/andrej-karpathy-skills	One CLAUDE.md that encodes Karpathy's coding-agent advice.
+Claude Code & Agent Skills	hesreallyhim/awesome-claude-code	The hand-picked awesome list for Claude Code.
+Claude Code & Agent Skills	ComposioHQ/awesome-claude-skills	Curated list of Claude Skills and tools.
+Claude Code & Agent Skills	VoltAgent/awesome-agent-skills	1000+ agent skills from official teams and the community.
+Claude Code & Agent Skills	wshobson/agents	Plugins, subagents, skills and commands for Claude Code.
+Claude Code & Agent Skills	thedotmack/claude-mem	Persistent memory across agent sessions.
+Claude Code & Agent Skills	github/spec-kit	GitHub's toolkit for spec-driven development with agents.
+Claude Code & Agent Skills	nextlevelbuilder/ui-ux-pro-max-skill	Design-intelligence skill for professional UI/UX.
+Claude Code & Agent Skills	modelcontextprotocol/servers	Reference Model Context Protocol (MCP) servers.
+Claude Code & Agent Skills	punkpeye/awesome-mcp-servers	The big list of MCP servers.
+AI & LLM Learning	rasbt/LLMs-from-scratch	Build a ChatGPT-like LLM in PyTorch, step by step.
+AI & LLM Learning	microsoft/generative-ai-for-beginners	21 lessons to start building with generative AI.
+AI & LLM Learning	microsoft/ML-For-Beginners	12 weeks, 26 lessons of classic machine learning.
+AI & LLM Learning	mlabonne/llm-course	LLM course with roadmaps and Colab notebooks.
+AI & LLM Learning	karpathy/nanoGPT	The simplest, fastest repo for training medium-sized GPTs.
+AI & LLM Learning	Shubhamsaboo/awesome-llm-apps	100+ working AI agent, skill and RAG apps.
+AI & LLM Learning	f/prompts.chat	The famous prompt collection (formerly Awesome ChatGPT Prompts).
+AI & LLM Learning	x1xhlol/system-prompts-and-models-of-ai-tools	Published system prompts of major AI coding tools.
+AI Tools & Frameworks	ollama/ollama	Run open LLMs locally with one command.
+AI Tools & Frameworks	ggml-org/llama.cpp	LLM inference in plain C/C++, runs everywhere.
+AI Tools & Frameworks	huggingface/transformers	The model framework behind most open models.
+AI Tools & Frameworks	pytorch/pytorch	The deep learning framework most research uses.
+AI Tools & Frameworks	tensorflow/tensorflow	Google's end-to-end machine learning platform.
+AI Tools & Frameworks	langchain-ai/langchain	The best-known framework for building LLM agents.
+AI Tools & Frameworks	n8n-io/n8n	Workflow automation with native AI, self-hostable.
+AI Tools & Frameworks	langgenius/dify	Build agentic workflows and RAG pipelines visually.
+AI Tools & Frameworks	open-webui/open-webui	Self-hosted ChatGPT-style UI for local and API models.
+AI Tools & Frameworks	Comfy-Org/ComfyUI	Node-based UI for image and video diffusion models.
+AI Tools & Frameworks	openai/whisper	Robust open speech recognition.
+AI Tools & Frameworks	browser-use/browser-use	Let AI agents drive a web browser.
+AI Tools & Frameworks	firecrawl/firecrawl	Turn websites into LLM-ready data.
+AI Tools & Frameworks	openai/codex	OpenAI's open-source coding agent for the terminal.
+AI Tools & Frameworks	google-gemini/gemini-cli	Google's open-source Gemini agent for the terminal.
+Awesome Lists & Cheat Sheets	sindresorhus/awesome	The list of awesome lists: the root of everything.
+Awesome Lists & Cheat Sheets	public-apis/public-apis	A huge collective list of free APIs.
+Awesome Lists & Cheat Sheets	awesome-selfhosted/awesome-selfhosted	Free software you can host yourself.
+Awesome Lists & Cheat Sheets	vinta/awesome-python	The definitive "which Python tool for X?" list.
+Awesome Lists & Cheat Sheets	avelino/awesome-go	Curated Go frameworks, libraries and software.
+Awesome Lists & Cheat Sheets	trimstray/the-book-of-secret-knowledge	Manuals, cheat sheets, one-liners and tools for engineers.
+Awesome Lists & Cheat Sheets	ripienaar/free-for-dev	SaaS, PaaS and IaaS with free tiers for developers.
+Awesome Lists & Cheat Sheets	github/gitignore	The official collection of .gitignore templates.
+Awesome Lists & Cheat Sheets	tldr-pages/tldr	Simple, community cheat sheets for console commands.
+Awesome Lists & Cheat Sheets	Chalarangelo/30-seconds-of-code	Short code snippets and articles for everyday dev work.
+Web & App Frameworks	react/react	The library for web and native user interfaces.
+Web & App Frameworks	vuejs/vue	The progressive JavaScript framework (Vue 2 repo).
+Web & App Frameworks	vercel/next.js	The React framework for production apps.
+Web & App Frameworks	sveltejs/svelte	Compiler-first web framework.
+Web & App Frameworks	tailwindlabs/tailwindcss	Utility-first CSS framework.
+Web & App Frameworks	shadcn-ui/ui	Copy-paste accessible React components.
+Web & App Frameworks	mrdoob/three.js	3D on the web.
+Web & App Frameworks	d3/d3	Data visualization with SVG, Canvas and HTML.
+Web & App Frameworks	fastapi/fastapi	Fast, modern Python API framework.
+Web & App Frameworks	flutter/flutter	Cross-platform apps from one Dart codebase.
+Dev Tools, Languages & Infra	torvalds/linux	The Linux kernel.
+Dev Tools, Languages & Infra	microsoft/vscode	Visual Studio Code.
+Dev Tools, Languages & Infra	neovim/neovim	Hyperextensible Vim-based editor.
+Dev Tools, Languages & Infra	nodejs/node	The Node.js JavaScript runtime.
+Dev Tools, Languages & Infra	microsoft/TypeScript	JavaScript with types.
+Dev Tools, Languages & Infra	golang/go	The Go programming language.
+Dev Tools, Languages & Infra	rust-lang/rust	The Rust programming language.
+Dev Tools, Languages & Infra	kubernetes/kubernetes	Production-grade container orchestration.
+Dev Tools, Languages & Infra	ohmyzsh/ohmyzsh	The framework for managing your zsh config.
+Dev Tools, Languages & Infra	astral-sh/uv	Extremely fast Python package manager in Rust.
+Dev Tools, Languages & Infra	supabase/supabase	Open-source Postgres development platform.
