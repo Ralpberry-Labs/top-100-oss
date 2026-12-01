@@ -43,6 +43,9 @@ for (const c of cats) {
   md += "\n";
 }
 
+const orig = JSON.parse(readFileSync(join(root, "originals.json"), "utf8"));
+md += `## More free guides from Ralpberry Labs\n\n${orig.length} free, open guides, roadmaps and interview prep repos:\n\n${orig.map((o) => `- [${o.name}](https://github.com/Ralpberry-Labs/${o.name}): ${o.desc}`).join("\n")}\n\n`;
+
 md += `## Top 10 by stars
 
 ${[...repos].sort((a, b) => b.stars - a.stars).slice(0, 10).map((r, n) => `${n + 1}. [${r.full_name}](${r.html_url}) — ${k(r.stars)} ⭐`).join("\n")}

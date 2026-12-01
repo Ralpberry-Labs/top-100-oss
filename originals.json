@@ -1,0 +1,802 @@
+[
+ {
+  "name": "freecodecamp-study-plan",
+  "desc": "freeCodeCamp-style study plan (unofficial)"
+ },
+ {
+  "name": "free-programming-books-ai",
+  "desc": "Free programming books for AI"
+ },
+ {
+  "name": "computer-science-ai",
+  "desc": "Computer science for AI"
+ },
+ {
+  "name": "build-your-own-x-ai",
+  "desc": "Build Your Own X"
+ },
+ {
+  "name": "project-based-learning-ai",
+  "desc": "Project-based learning for AI"
+ },
+ {
+  "name": "developer-roadmap-ai",
+  "desc": "Developer roadmap for AI engineers in 2027"
+ },
+ {
+  "name": "cs-video-courses-ai",
+  "desc": "CS video courses for AI"
+ },
+ {
+  "name": "the-art-of-command-line-ai",
+  "desc": "The art of command line for AI coding agents"
+ },
+ {
+  "name": "you-dont-know-typescript",
+  "desc": "You Don't Know TypeScript"
+ },
+ {
+  "name": "every-programmer-should-know-ai",
+  "desc": "Every programmer should know, AI edition"
+ },
+ {
+  "name": "papers-we-love-ai",
+  "desc": "Papers We Love"
+ },
+ {
+  "name": "web-dev-for-beginners-ai",
+  "desc": "Web Dev for Beginners with AI"
+ },
+ {
+  "name": "coding-interview-university-2027",
+  "desc": "Coding Interview University 2027"
+ },
+ {
+  "name": "python-algorithms-explained",
+  "desc": "Python Algorithms Explained"
+ },
+ {
+  "name": "javascript-algorithms-typescript",
+  "desc": "JavaScript algorithms in TypeScript"
+ },
+ {
+  "name": "dsa-visualized",
+  "desc": "DSA Visualized"
+ },
+ {
+  "name": "leetcode-patterns",
+  "desc": "LeetCode Patterns"
+ },
+ {
+  "name": "tech-interview-handbook-behavioral",
+  "desc": "Tech interview handbook for the behavioral round"
+ },
+ {
+  "name": "interviews-cheatsheets",
+  "desc": "Interviews cheat sheets"
+ },
+ {
+  "name": "go-algorithms-explained",
+  "desc": "Go Algorithms Explained"
+ },
+ {
+  "name": "leetcode-master-150",
+  "desc": "LeetCode Master 150"
+ },
+ {
+  "name": "leetcode-sql",
+  "desc": "LeetCode SQL solutions"
+ },
+ {
+  "name": "dsa-bootcamp-python",
+  "desc": "DSA Bootcamp in Python"
+ },
+ {
+  "name": "oi-wiki-english",
+  "desc": "OI Wiki in English"
+ },
+ {
+  "name": "devops-exercises-ai",
+  "desc": "DevOps Exercises for AI Engineers"
+ },
+ {
+  "name": "system-design-primer-ai",
+  "desc": "System Design Primer for AI"
+ },
+ {
+  "name": "system-design-101-diagrams",
+  "desc": "System Design 101 in Diagrams"
+ },
+ {
+  "name": "awesome-scalability-ai",
+  "desc": "Awesome Scalability for AI"
+ },
+ {
+  "name": "system-design-case-studies",
+  "desc": "System design case studies"
+ },
+ {
+  "name": "awesome-low-level-design",
+  "desc": "Awesome Low-Level Design"
+ },
+ {
+  "name": "claude-code-recipes",
+  "desc": "Claude Code recipes"
+ },
+ {
+  "name": "agent-skills-library",
+  "desc": "Skills library of 14 original, ready-to-use Agent Skills (SKILL.md) for Claude Code, Codex and other AI agents"
+ },
+ {
+  "name": "claude-plugins-marketplace",
+  "desc": "Claude Plugins marketplace for Claude Code"
+ },
+ {
+  "name": "superpowers-workflow",
+  "desc": "Superpowers workflow for AI coding agents (Claude Code, Codex)"
+ },
+ {
+  "name": "engineering-skills",
+  "desc": "Engineering skills for AI coding agents (Claude Code, Codex)"
+ },
+ {
+  "name": "agent-skills-frontend",
+  "desc": "Agent skills for frontend (Claude Code, Codex)"
+ },
+ {
+  "name": "claude-md-templates",
+  "desc": "CLAUDE.md templates for 20+ stacks (Next.js, FastAPI, Django, Rails, Go, Rust, Spring, .NET, Flutter, Expo, Te"
+ },
+ {
+  "name": "awesome-claude-code-tips",
+  "desc": "Awesome Claude Code tips"
+ },
+ {
+  "name": "awesome-claude-skills-examples",
+  "desc": "Awesome Claude Skills examples"
+ },
+ {
+  "name": "awesome-agents-md",
+  "desc": "Awesome AGENTS.md"
+ },
+ {
+  "name": "claude-code-agents",
+  "desc": "Claude Code agents"
+ },
+ {
+  "name": "claude-memory-patterns",
+  "desc": "Claude memory patterns for AI agents"
+ },
+ {
+  "name": "spec-kit-guide",
+  "desc": "Spec Kit guide"
+ },
+ {
+  "name": "ui-ux-design-skill",
+  "desc": "UI/UX design skill for AI coding agents (Agent Skills SKILL.md + Claude Code plugin)"
+ },
+ {
+  "name": "mcp-servers-templates",
+  "desc": "MCP servers templates"
+ },
+ {
+  "name": "mcp-servers-cookbook",
+  "desc": "MCP servers cookbook"
+ },
+ {
+  "name": "llm-from-scratch-mini",
+  "desc": "LLMs from scratch, mini edition"
+ },
+ {
+  "name": "generative-ai-for-beginners-rag",
+  "desc": "Generative AI for beginners, RAG edition"
+ },
+ {
+  "name": "llm-evals-for-beginners",
+  "desc": "LLM evals for beginners"
+ },
+ {
+  "name": "llm-course-fine-tuning",
+  "desc": "LLM course on fine-tuning open models"
+ },
+ {
+  "name": "nano-agent",
+  "desc": "nano-agent"
+ },
+ {
+  "name": "awesome-llm-apps-templates",
+  "desc": "Awesome LLM apps templates"
+ },
+ {
+  "name": "awesome-prompt-patterns",
+  "desc": "Awesome prompt patterns"
+ },
+ {
+  "name": "system-prompts-templates",
+  "desc": "System prompts for AI tools"
+ },
+ {
+  "name": "ollama-local-llm-guide",
+  "desc": "Ollama local LLM guide"
+ },
+ {
+  "name": "llama-cpp-gguf-guide",
+  "desc": "llama.cpp GGUF guide"
+ },
+ {
+  "name": "transformers-cheatsheet",
+  "desc": "Transformers cheat sheet for the Hugging Face ecosystem (v5)"
+ },
+ {
+  "name": "pytorch-snippets",
+  "desc": "PyTorch snippets"
+ },
+ {
+  "name": "tensorflow-deep-learning-cheatsheet",
+  "desc": "TensorFlow deep learning cheat sheet"
+ },
+ {
+  "name": "langchain-alternatives",
+  "desc": "LangChain alternatives"
+ },
+ {
+  "name": "n8n-ai-workflows",
+  "desc": "n8n AI workflows"
+ },
+ {
+  "name": "dify-rag-recipes",
+  "desc": "Dify RAG recipes for production RAG pipelines in Dify or any stack"
+ },
+ {
+  "name": "open-webui-stack",
+  "desc": "Open WebUI stack"
+ },
+ {
+  "name": "comfyui-workflows",
+  "desc": "ComfyUI workflows from beginner to advanced"
+ },
+ {
+  "name": "whisper-transcription",
+  "desc": "Whisper transcription guide"
+ },
+ {
+  "name": "browser-use-guide",
+  "desc": "Browser use guide"
+ },
+ {
+  "name": "firecrawl-alternatives",
+  "desc": "Firecrawl alternatives compared (Crawl4AI, Jina Reader, Trafilatura, Scrapy, Crawlee, Docling) plus a tested s"
+ },
+ {
+  "name": "codex-cli-guide",
+  "desc": "Codex CLI guide"
+ },
+ {
+  "name": "gemini-cli-alternatives",
+  "desc": "Gemini CLI alternatives"
+ },
+ {
+  "name": "awesome-ai-tools",
+  "desc": "Awesome AI tools for developers"
+ },
+ {
+  "name": "public-apis-ai",
+  "desc": "Public APIs for AI"
+ },
+ {
+  "name": "awesome-selfhosted-ai",
+  "desc": "Awesome Selfhosted AI"
+ },
+ {
+  "name": "awesome-python-ai",
+  "desc": "Awesome Python AI"
+ },
+ {
+  "name": "awesome-cli-tools",
+  "desc": "Awesome CLI Tools"
+ },
+ {
+  "name": "secret-knowledge-one-liners",
+  "desc": "Secret knowledge one-liners for sysadmins, DevOps and developers"
+ },
+ {
+  "name": "free-for-dev-ai",
+  "desc": "Free for Dev AI"
+ },
+ {
+  "name": "tldr-ai",
+  "desc": "TLDR AI"
+ },
+ {
+  "name": "30-seconds-of-python",
+  "desc": "30 seconds of Python"
+ },
+ {
+  "name": "react-interview-questions",
+  "desc": "React interview questions and answers for 2026 with code examples"
+ },
+ {
+  "name": "vue-cheatsheet",
+  "desc": "Vue cheat sheet for Vue 3 with copy-paste examples"
+ },
+ {
+  "name": "nextjs-best-practices",
+  "desc": "Next.js App Router best practices for Next.js 16"
+ },
+ {
+  "name": "svelte-5-cheatsheet",
+  "desc": "Svelte 5 cheat sheet with runes ($state, $derived, $effect, $props), events, bindings, snippets, attachments, "
+ },
+ {
+  "name": "tailwind-components",
+  "desc": "Tailwind CSS components"
+ },
+ {
+  "name": "ui-blocks",
+  "desc": "UI blocks for React and Tailwind CSS v4"
+ },
+ {
+  "name": "threejs-examples-explained",
+  "desc": "three.js examples explained line by line"
+ },
+ {
+  "name": "d3-chart-gallery",
+  "desc": "D3 chart gallery"
+ },
+ {
+  "name": "fastapi-template",
+  "desc": "FastAPI template for production"
+ },
+ {
+  "name": "flutter-cheatsheet",
+  "desc": "Flutter cheat sheet for Flutter 3.50 and Dart 3.14"
+ },
+ {
+  "name": "linux-command-cheatsheet",
+  "desc": "Linux command cheat sheet organized by task, with working examples"
+ },
+ {
+  "name": "vscode-tips",
+  "desc": "VS Code tips and tricks"
+ },
+ {
+  "name": "neovim-starter-config",
+  "desc": "Small, documented Neovim starter config in Lua for Neovim 0.12+"
+ },
+ {
+  "name": "nodejs-interview-questions",
+  "desc": "100 Node.js interview questions with answers and runnable code"
+ },
+ {
+  "name": "typescript-cheatsheet",
+  "desc": "TypeScript cheat sheet with type-checked examples"
+ },
+ {
+  "name": "go-cheatsheet",
+  "desc": "Go cheat sheet (Golang)"
+ },
+ {
+  "name": "rust-cheatsheet",
+  "desc": "Rust cheat sheet with tested examples"
+ },
+ {
+  "name": "kubernetes-cheatsheet",
+  "desc": "Kubernetes cheat sheet"
+ },
+ {
+  "name": "zsh-productivity",
+  "desc": "Zsh productivity guide with a ready, framework-free .zshrc"
+ },
+ {
+  "name": "uv-python-tooling",
+  "desc": "uv Python tooling guide and template"
+ },
+ {
+  "name": "supabase-recipes",
+  "desc": "Supabase recipes with tested SQL"
+ },
+ {
+  "name": "gitignore-ai",
+  "desc": "gitignore for AI"
+ },
+ {
+  "name": "free-programming-books-python",
+  "desc": "Free Python books, legally free"
+ },
+ {
+  "name": "free-programming-books-javascript",
+  "desc": "Free JavaScript books and free TypeScript books, legally free"
+ },
+ {
+  "name": "free-programming-books-java",
+  "desc": "Free Java books, legally free"
+ },
+ {
+  "name": "free-programming-books-cpp",
+  "desc": "Free C and C++ books, legally free"
+ },
+ {
+  "name": "free-programming-books-go-rust",
+  "desc": "Free Go and Rust books, legally free"
+ },
+ {
+  "name": "best-programming-books",
+  "desc": "The best programming books of all time, ranked by topic"
+ },
+ {
+  "name": "computer-science-textbooks",
+  "desc": "Computer science textbooks mapped to every core CS course"
+ },
+ {
+  "name": "free-math-textbooks",
+  "desc": "Free math textbooks for programmers and machine learning"
+ },
+ {
+  "name": "machine-learning-books",
+  "desc": "The best machine learning, deep learning and LLM books, free and paid, sorted by level from beginner to resear"
+ },
+ {
+  "name": "software-engineering-books",
+  "desc": "Classic software engineering books on craft, architecture, testing, refactoring, delivery, teams and careers, "
+ },
+ {
+  "name": "system-design-books",
+  "desc": "Best system design books, distributed systems books, classic papers and free courses for 2027"
+ },
+ {
+  "name": "data-science-books",
+  "desc": "Best data science books, free and paid"
+ },
+ {
+  "name": "cybersecurity-books",
+  "desc": "Best cybersecurity books and free resources"
+ },
+ {
+  "name": "how-to-master-python",
+  "desc": "How to master Python in 2027"
+ },
+ {
+  "name": "how-to-master-javascript",
+  "desc": "How to master JavaScript in 2027"
+ },
+ {
+  "name": "how-to-master-typescript",
+  "desc": "How to master TypeScript in 2027"
+ },
+ {
+  "name": "how-to-master-java",
+  "desc": "How to master Java in 2027"
+ },
+ {
+  "name": "how-to-master-cpp",
+  "desc": "How to master C++ in 2027"
+ },
+ {
+  "name": "how-to-master-go",
+  "desc": "How to master Go (Golang) in 2027"
+ },
+ {
+  "name": "how-to-master-rust",
+  "desc": "How to master Rust in 2027"
+ },
+ {
+  "name": "how-to-master-php",
+  "desc": "How to master PHP in 2027"
+ },
+ {
+  "name": "how-to-master-sql",
+  "desc": "How to master SQL and databases in 2027"
+ },
+ {
+  "name": "how-to-master-git",
+  "desc": "How to master Git and GitHub in 2027"
+ },
+ {
+  "name": "how-to-master-linux",
+  "desc": "How to master Linux and the command line in 2027"
+ },
+ {
+  "name": "how-to-master-docker",
+  "desc": "How to master Docker and containers in 2027"
+ },
+ {
+  "name": "how-to-master-kubernetes",
+  "desc": "How to master Kubernetes in 2027"
+ },
+ {
+  "name": "how-to-master-aws",
+  "desc": "How to master AWS in 2027"
+ },
+ {
+  "name": "how-to-master-react",
+  "desc": "How to master React in 2027"
+ },
+ {
+  "name": "how-to-master-functional-programming",
+  "desc": "How to master functional programming in 2027"
+ },
+ {
+  "name": "how-to-master-swift-ios",
+  "desc": "How to master Swift and iOS development in 2027"
+ },
+ {
+  "name": "how-to-master-kotlin-android",
+  "desc": "How to master Kotlin and Android development in 2027"
+ },
+ {
+  "name": "how-to-master-flutter",
+  "desc": "How to master Flutter and Dart in 2027"
+ },
+ {
+  "name": "how-to-master-data-structures",
+  "desc": "How to master data structures and algorithms"
+ },
+ {
+  "name": "awesome-ui-ux-resources",
+  "desc": "Curated UI/UX design resources"
+ },
+ {
+  "name": "awesome-design-systems-guide",
+  "desc": "The best public design systems to study (Material 3, Carbon, Primer, GOV.UK, Fluent, Spectrum and more) plus a"
+ },
+ {
+  "name": "how-to-master-ui-ux",
+  "desc": "How to master UI/UX design"
+ },
+ {
+  "name": "awesome-figma-resources",
+  "desc": "Curated Figma resources"
+ },
+ {
+  "name": "awesome-web-accessibility",
+  "desc": "Awesome web accessibility (a11y)"
+ },
+ {
+  "name": "free-design-resources",
+  "desc": "Free design resources with licenses explained"
+ },
+ {
+  "name": "awesome-color-typography",
+  "desc": "Color theory and typography for UI"
+ },
+ {
+  "name": "amazon-interview-questions",
+  "desc": "Amazon interview questions for SDE roles"
+ },
+ {
+  "name": "amazon-leadership-principles-interview",
+  "desc": "Amazon Leadership Principles interview guide"
+ },
+ {
+  "name": "google-interview-questions",
+  "desc": "Google interview questions for software engineers"
+ },
+ {
+  "name": "meta-interview-questions",
+  "desc": "Meta interview questions for software engineers"
+ },
+ {
+  "name": "microsoft-interview-questions",
+  "desc": "Microsoft interview questions for software engineers"
+ },
+ {
+  "name": "apple-interview-questions",
+  "desc": "Apple software engineer interview questions"
+ },
+ {
+  "name": "faang-interview-prep",
+  "desc": "A complete FAANG and big tech interview prep plan"
+ },
+ {
+  "name": "system-design-interview-questions",
+  "desc": "50 system design interview questions with structured answer outlines"
+ },
+ {
+  "name": "sql-interview-questions",
+  "desc": "SQL interview questions with answers, easy to hard"
+ },
+ {
+  "name": "python-interview-questions",
+  "desc": "Python interview questions and answers with runnable, tested code"
+ },
+ {
+  "name": "javascript-interview-questions",
+  "desc": "JavaScript interview questions and answers with runnable, tested code"
+ },
+ {
+  "name": "java-interview-questions",
+  "desc": "Java interview questions and answers with tested code"
+ },
+ {
+  "name": "frontend-interview-questions",
+  "desc": "Frontend interview questions and answers for 2027"
+ },
+ {
+  "name": "backend-interview-questions",
+  "desc": "Backend interview questions and answers for 2027"
+ },
+ {
+  "name": "machine-learning-interview-questions",
+  "desc": "Machine learning interview questions and answers from basics to deep learning and LLMs"
+ },
+ {
+  "name": "data-science-interview-questions",
+  "desc": "Data science interview questions with answers"
+ },
+ {
+  "name": "devops-interview-questions",
+  "desc": "DevOps and SRE interview questions with answers"
+ },
+ {
+  "name": "product-manager-interview-questions",
+  "desc": "Product manager interview questions with frameworks and sample answers"
+ },
+ {
+  "name": "cs-fundamentals-interview-questions",
+  "desc": "CS fundamentals interview questions with answers"
+ },
+ {
+  "name": "salary-negotiation-guide",
+  "desc": "How software engineers negotiate job offers"
+ },
+ {
+  "name": "resume-for-software-engineers",
+  "desc": "How to write a software engineer resume that gets interviews"
+ },
+ {
+  "name": "blind-75-leetcode-solutions",
+  "desc": "The Blind 75 LeetCode list with tested Python solutions, time and space complexity, and a one-line key insight"
+ },
+ {
+  "name": "online-assessment-prep",
+  "desc": "How to prepare for coding online assessments (OA)"
+ },
+ {
+  "name": "best-websites-to-learn-coding",
+  "desc": "The best websites to learn coding in 2027, free and paid, by goal and level"
+ },
+ {
+  "name": "best-youtube-channels-for-programmers",
+  "desc": "The best YouTube channels for programmers, sorted by topic and level"
+ },
+ {
+  "name": "free-coding-courses",
+  "desc": "Free coding courses from Harvard CS50, MIT OpenCourseWare, Stanford, Berkeley, CMU, Helsinki MOOCs, freeCodeCa"
+ },
+ {
+  "name": "coding-practice-websites",
+  "desc": "Best coding practice websites compared"
+ },
+ {
+  "name": "best-coding-newsletters-podcasts",
+  "desc": "Best coding newsletters, podcasts and blogs for software developers in 2027"
+ },
+ {
+  "name": "best-free-developer-tools",
+  "desc": "Best free developer tools by category"
+ },
+ {
+  "name": "first-contributions-guide",
+  "desc": "How to make your first open source contribution, step by step"
+ },
+ {
+  "name": "app-ideas-2027",
+  "desc": "70+ app ideas and coding project ideas by level (beginner, intermediate, advanced, AI) with core features, str"
+ },
+ {
+  "name": "best-places-to-learn-ai-ml",
+  "desc": "Best places to learn AI and machine learning in 2027"
+ },
+ {
+  "name": "coding-challenges-list",
+  "desc": "Curated coding challenges list"
+ },
+ {
+  "name": "awesome-machine-learning-2027",
+  "desc": "Curated, status-checked machine learning frameworks, libraries and tools for 2027 by language (Python, R, Juli"
+ },
+ {
+  "name": "awesome-deep-learning-courses",
+  "desc": "The best deep learning courses in 2027, free and paid"
+ },
+ {
+  "name": "awesome-llm-resources",
+  "desc": "Curated list of large language model (LLM) resources for 2027"
+ },
+ {
+  "name": "awesome-ai-agents-2027",
+  "desc": "Curated list of AI agents and AI agent frameworks for 2027"
+ },
+ {
+  "name": "awesome-generative-ai-resources",
+  "desc": "Curated generative AI resources for 2027"
+ },
+ {
+  "name": "awesome-computer-vision-resources",
+  "desc": "Curated computer vision resources for 2027"
+ },
+ {
+  "name": "awesome-nlp-resources",
+  "desc": "Curated natural language processing (NLP) resources for 2027"
+ },
+ {
+  "name": "awesome-mlops-resources",
+  "desc": "Curated MLOps resources"
+ },
+ {
+  "name": "math-for-machine-learning",
+  "desc": "Math for machine learning, free"
+ },
+ {
+  "name": "kaggle-competitions-guide",
+  "desc": "How to get good at Kaggle"
+ },
+ {
+  "name": "best-ai-blogs-newsletters",
+  "desc": "The best AI blogs, newsletters and research feeds, curated"
+ },
+ {
+  "name": "awesome-ai-datasets",
+  "desc": "Awesome AI datasets"
+ },
+ {
+  "name": "reinforcement-learning-resources",
+  "desc": "Reinforcement learning resources"
+ },
+ {
+  "name": "how-to-learn-machine-learning",
+  "desc": "How to learn machine learning from zero"
+ },
+ {
+  "name": "how-to-learn-programming",
+  "desc": "How to learn programming from zero"
+ },
+ {
+  "name": "how-to-learn-system-design",
+  "desc": "How to learn system design"
+ },
+ {
+  "name": "how-to-learn-web-development",
+  "desc": "How to learn web development from zero"
+ },
+ {
+  "name": "how-to-learn-cybersecurity",
+  "desc": "How to learn cybersecurity in 2027"
+ },
+ {
+  "name": "how-to-learn-game-development",
+  "desc": "How to learn game development in 2027"
+ },
+ {
+  "name": "how-to-learn-cloud-computing",
+  "desc": "How to learn cloud computing in 2027"
+ },
+ {
+  "name": "how-to-learn-mobile-development",
+  "desc": "How to learn mobile app development in 2027"
+ },
+ {
+  "name": "how-to-learn-data-engineering",
+  "desc": "How to learn data engineering in 2027"
+ },
+ {
+  "name": "how-to-learn-devops",
+  "desc": "How to learn DevOps in 2027"
+ },
+ {
+  "name": "how-to-learn-competitive-programming",
+  "desc": "How to learn competitive programming in 2027"
+ },
+ {
+  "name": "how-to-master-csharp",
+  "desc": "How to master C# and .NET in 2027"
+ },
+ {
+  "name": "how-to-master-nodejs",
+  "desc": "How to master Node.js in 2027"
+ },
+ {
+  "name": "awesome-ux-research",
+  "desc": "Awesome UX research"
+ }
+]
